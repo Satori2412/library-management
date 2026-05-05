@@ -1,0 +1,6 @@
+# Library Management System — Requirements
+# NEU-College of Technology | DATCOM Lab
+
+sqlalchemy>=2.0
+mysql-connector-python>=8.0
+tabulate>=0.9

@@ -1,0 +1,15 @@
+# Report folder
+report/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Backups
+backups/
+
+# OS
+Thumbs.db
+.DS_Store
